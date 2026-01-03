@@ -33,6 +33,7 @@ Checking the company's Tech stack through [Stackshare](https://stackshare.io/) m
 - [Multimedia :movie_camera:](#multimedia-movie_camera)
 - [Sea :ocean:](#sea-ocean)
 - [Security :lock:](#security-lock)
+- [SAAS for Marketing:](#saas-soft)
 - [Social :couple:](#social-couple)
 - [Sport :soccer:](#sport-soccer)
 - [Telcos :telephone_receiver:](#telcos-telephone_receiver)
@@ -465,6 +466,8 @@ Checking the company's Tech stack through [Stackshare](https://stackshare.io/) m
 | [Snyk](https://snyk.io/) [:rocket:](https://snyk.io/careers/) [:octocat:](https://github.com/snyk) | Helps developers find and fix security vulnerabilities in code. | `Lisboa` |
 | [Vawlt](https://vawlt.io) [:rocket:](https://vawlt.io/company/careers) | Cloud-based data security and encryption solutions | `Lisboa` `Remote` |
 
+## SAAS for Marketing:
+| [Digital Loyalty Card]([https://www.xing.com/](https://digitalloyaltycard.io/)) [:rocket:]([https://new-work.se/en/career/our-brands/xing_brand](https://digitalloyaltycard.io/)) | We help restaurants, salons, gyms, and retail stores replace outdated paper punch cards with branded Digital Loyalty Cards that live directly in your customers' Apple Wallet and Google Pay. | `Lisbon` |
 
 ## Social :couple:
 
